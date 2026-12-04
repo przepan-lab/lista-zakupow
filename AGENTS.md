@@ -26,7 +26,7 @@ Instrukcje dotyczą całego repozytorium. Właściciel korzysta z aplikacji zain
 ## Wydania i weryfikacja
 
 - Uwzględniaj instalację pod ścieżką `/lista-zakupow/`. Zachowaj działające ścieżki względne, zakres i tożsamość zainstalowanej PWA.
-- Przy zmianie plików aplikacji uwzględnij nową wersję pamięci podręcznej w `sw.js` i komplet plików potrzebnych offline. Zachowaj usuwanie tylko starych pamięci z prefiksem aplikacji. Sama edycja dokumentacji nie wymaga zmiany wersji.
+- Przy każdej aktualizacji aplikacji zwiększ numer wersji w stopce `index.html`. Tego samego oznaczenia (np. `v1.1`) użyj jako końcówki nazwy pamięci `CACHE` w `sw.js`. Sprawdź komplet plików potrzebnych offline. Zachowaj usuwanie tylko starych pamięci z prefiksem aplikacji. Sama edycja dokumentacji nie wymaga zmiany wersji.
 - Dobierz testy do zmiany. Przy zmianach w liście sprawdź oba statusy, polską kolejność, literówki, duplikaty oraz zapis po ponownym otwarciu. Przy zmianach dotyczących danych sprawdź też eksport, import starej kopii, odrzucenie błędnego pliku i anulowanie importu.
 - Przy zmianach interfejsu sprawdź zwykły dotyk, przytrzymanie, przewijanie, oba motywy i wysokość wiersza. Urządzenie odniesienia to Samsung z Androidem i Brave. Jeżeli użyto emulacji, wskaż, które próby wymagają jeszcze telefonu.
 - Przy wydaniu aplikacji sprawdź start bez sieci po pierwszym otwarciu online oraz przejście ze starej wersji na nową z zachowaniem listy. Procedura publikacji i próby aktualizacji jest w [README](README.md#publikacja-i-aktualizacja).
