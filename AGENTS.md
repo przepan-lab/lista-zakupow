@@ -1,6 +1,6 @@
 # Zasady pracy nad aplikacją „Lista zakupów”
 
-Instrukcje dotyczą całego repozytorium. Właściciel korzysta z aplikacji zainstalowanej z GitHub Pages na ekranie głównym telefonu Samsung z Androidem i przeglądarką Brave.
+Instrukcje dotyczą całego repozytorium.
 
 ## Zakres zmian i zgoda właściciela
 
@@ -19,14 +19,16 @@ Instrukcje dotyczą całego repozytorium. Właściciel korzysta z aplikacji zain
 ## Dane i zgodność
 
 - Dane użytkownika pozostają lokalnie. Do pracy i testów używaj fikcyjnych nazw. Nie umieszczaj rzeczywistych list, eksportów ani zrzutów z danymi w repozytorium, zgłoszeniach lub materiałach do przeglądu.
-- Zachowaj możliwość odczytu istniejącego zapisu pod kluczem `lista-zakupow-pl-v1` i kopii JSON w wersji 1. Kształt obu formatów opisuje [README](README.md#zapis-i-kopie-zapasowe).
+- Zachowaj możliwość odczytu istniejącego zapisu pod kluczem `lista-zakupow-pl-v1` i kopii JSON w wersji 1. Zapis lokalny to tablica wpisów z polami `name` i `done`. Plik kopii zawiera tę tablicę w polu `items` oraz liczbowe pole `version`.
 - Aktualizacja aplikacji musi zachować towary i ich statusy. Jeżeli zmiana wymaga migracji, sprawdź ją na fikcyjnej liście w starym formacie i obsłuż błąd bez utraty oryginału. Nie zalecaj czyszczenia danych witryny jako sposobu aktualizowania aplikacji.
 - Przy imporcie sprawdzaj całą kopię przed zastąpieniem listy i zachowaj potwierdzenie użytkownika. Anulowanie lub odrzucenie pliku musi zachować dotychczasowe dane.
 
 ## Wydania i weryfikacja
 
+- Szczegółowe raporty z testów, propozycje poprawek i informacje o urządzeniu właściciela zapisuj w prywatnych notatkach poza repozytorium. W publicznej dokumentacji zachowuj instrukcje i krótkie ostrzeżenia przydatne użytkownikom.
+
 - Uwzględniaj instalację pod ścieżką `/lista-zakupow/`. Zachowaj działające ścieżki względne, zakres i tożsamość zainstalowanej PWA.
 - Przy każdej aktualizacji aplikacji zwiększ numer wersji w stopce `index.html`. Tego samego oznaczenia (np. `v1.1`) użyj jako końcówki nazwy pamięci `CACHE` w `sw.js`. Sprawdź komplet plików potrzebnych offline. Zachowaj usuwanie tylko starych pamięci z prefiksem aplikacji. Sama edycja dokumentacji nie wymaga zmiany wersji.
 - Dobierz testy do zmiany. Przy zmianach w liście sprawdź oba statusy, polską kolejność, literówki, duplikaty oraz zapis po ponownym otwarciu. Przy zmianach dotyczących danych sprawdź też eksport, import starej kopii, odrzucenie błędnego pliku i anulowanie importu.
-- Przy zmianach interfejsu sprawdź zwykły dotyk, przytrzymanie, przewijanie, oba motywy i wysokość wiersza. Urządzenie odniesienia to Samsung z Androidem i Brave. Jeżeli użyto emulacji, wskaż, które próby wymagają jeszcze telefonu.
-- Przy wydaniu aplikacji sprawdź start bez sieci po pierwszym otwarciu online oraz przejście ze starej wersji na nową z zachowaniem listy. Procedura publikacji i próby aktualizacji jest w [README](README.md#publikacja-i-aktualizacja).
+- Przy zmianach interfejsu sprawdź zwykły dotyk, przytrzymanie, przewijanie, oba motywy i wysokość wiersza. Uwzględnij aplikację uruchamianą z ekranu głównego telefonu z Androidem. Jeżeli użyto emulacji, wskaż, które próby wymagają jeszcze telefonu.
+- Przy wydaniu aplikacji sprawdź start bez sieci po pierwszym otwarciu online oraz przejście ze starej wersji na nową z zachowaniem listy.
