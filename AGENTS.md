@@ -13,7 +13,7 @@ Instrukcje dotyczą całego repozytorium.
 - Zachowaj szybkie dodawanie przyciskiem „+” i klawiszem Enter, podpowiedzi w trakcie wpisywania oraz dopasowanie drobnych literówek. Wybór kupionego towaru przywraca go do zakupów. Istniejący towar może zajmować tylko jedno miejsce w obu sekcjach łącznie.
 - Zachowaj polską kolejność alfabetyczną osobno w „Do kupienia” i „Kupione”. Zaznaczenie pola przenosi towar na dół, wyszarza go i przekreśla. Odznaczenie przywraca go do zakupów.
 - Zachowaj zmianę nazwy, blokadę duplikatów także przy edycji oraz trwałe usuwanie z potwierdzeniem. Usunięty towar znika również z podpowiedzi.
-- Zachowaj krótki dotyk do zmiany statusu i długie przytrzymanie do edycji. Obecnie po 500 ms wiersz się podświetla, a po zwolnieniu palca otwiera się edytor. Ruch większy niż 10 pikseli CSS, opuszczenie obszaru etykiety lub anulowanie gestu przerywa przytrzymanie. Przewijanie nie może zmieniać statusu ani otwierać edytora.
+- W wierszu tylko pole wyboru przełącza status towaru. Krótkie dotknięcie nazwy pozostawia towar w bieżącej sekcji. Zachowaj długie przytrzymanie do edycji. Obecnie po 500 ms wiersz się podświetla, a po zwolnieniu palca otwiera się edytor. Ruch większy niż 10 pikseli CSS, opuszczenie obszaru pola i nazwy lub anulowanie gestu przerywa przytrzymanie. Przewijanie nie może zmieniać statusu ani otwierać edytora.
 - Zachowaj kompaktowy układ, oba motywy systemowe i ikonę białego koszyka na zielonym tle. Ustalona wysokość zwykłego wiersza to 42 px. Obecny układ dopuszcza wzrost przy zawijaniu tekstu. Nie zmieniaj tych wymiarów ani nie dodawaj zbędnych przycisków lub komunikatów.
 
 ## Dane i zgodność
