@@ -7,7 +7,7 @@ Lista zakupów na telefon, z obsługą bez internetu po pierwszym otwarciu onlin
 ## Korzystanie na telefonie
 
 - Wpisz nazwę i dotknij „+” lub naciśnij Enter. Możesz też wybrać towar z podpowiedzi. Wybranie kupionego towaru przywraca go do zakupów.
-- Dotknij nazwy lub pola wyboru, aby przenieść towar do sekcji „Kupione”. Kolejne dotknięcie przywraca go do „Do kupienia”. Obie sekcje są sortowane alfabetycznie.
+- Dotknij pola wyboru obok nazwy, aby przenieść towar do sekcji „Kupione”. Kolejne dotknięcie pola przywraca go do „Do kupienia”. Obie sekcje są sortowane alfabetycznie.
 - Aby zmienić nazwę lub usunąć towar, przytrzymaj go przez około pół sekundy i podnieś palec. Możesz również użyć przycisku „Edytuj”.
 
 ## Zapis i kopie zapasowe
